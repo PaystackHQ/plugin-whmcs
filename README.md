@@ -11,7 +11,7 @@ Here you can browse the source code, look at open issues and keep track of devel
 
 - Existing WHMCS installation on your web server.
 - Supported Web Servers: Apache and Nginx
-- PHP with the 19 Nov 2026 security fixes, which include critical remote code execution flaws in sessions, core and PHP-FPM ([php.net changelog](https://www.php.net/ChangeLog-8.php#8.5.13)): **8.2.36, 8.3.37, 8.4.28, 8.5.13 or later**. These also cover the 21 Oct 2026 fixes (GHSA-w8hw-w9fx-j79w, GHSA-6wmf-4rv5-p3rp). Pick a version your WHMCS release supports. PHP 8.2 stops receiving security fixes on 31 Dec 2026. PHP 8.1 and older no longer receive security fixes, so if your WHMCS release can't run a patched PHP, upgrade WHMCS first.
+- PHP with the 17 Dec 2026 security fixes, which include critical flaws in the Apache module (mod_php), MySQL string escaping and shell escaping (CVE-2026-151113, CVE-2026-150630, CVE-2026-151070, CVE-2026-128988; [php.net announcement](https://www.php.net/archive/2026.php#2026-12-17-1), [ChangeLog](https://www.php.net/ChangeLog-8.php)): **8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 or later**. These releases also include the 19 Nov and 21 Oct 2026 fixes. Pick a version your WHMCS release supports. PHP 8.2 stops receiving security fixes on 31 Dec 2026. PHP 8.1 and older no longer receive security fixes, so if your WHMCS release can't run a patched PHP, upgrade WHMCS first.
 - PHP extensions required by WHMCS, MySQL and a web browser
 - cURL (7.34.0 or more recent)
 - OpenSSL v1.0.1 or more recent
